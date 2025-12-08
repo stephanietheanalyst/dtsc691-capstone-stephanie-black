@@ -1,0 +1,12 @@
+variable,source
+iso3,master_panel_for_bi_simple.csv
+year,master_panel_for_bi_simple.csv
+region,master_panel_for_bi_simple.csv
+onset_any,master_panel_for_bi_simple.csv
+onset_1yr,master_panel_for_bi_simple.csv
+milex_const_2023_usd_millions,master_panel_for_bi_simple.csv
+u5_mr,master_panel_for_bi_simple.csv
+wgi_ge,master_panel_for_bi_simple.csv
+pk_budget_millions,master_panel_for_bi_simple.csv
+pk_personnel,master_panel_for_bi_simple.csv
+ln_milex,master_panel_for_bi_simple.csv

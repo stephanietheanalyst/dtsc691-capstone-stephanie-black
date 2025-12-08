@@ -1,0 +1,9 @@
+DTSC 691 — Conflict Onset Project: Run Summary (Stephanie Black)
+Input panel: master_panel_1990_2024.csv
+Output BI (simple): master_panel_for_bi_simple.csv
+Output BI (with region): master_panel_for_bi_with_region.csv
+Rows (df): 6764
+Rows (df_clean): 3033
+Years: 1990–2024
+Regions: East Asia & Pacific; Europe & Central Asia; Latin America & Caribbean; Middle East & North Africa; North America; South Asia; Sub-Saharan Africa
+AUC (if modeled): 0.779
